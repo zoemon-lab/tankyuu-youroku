@@ -1,0 +1,27 @@
+{
+  "name": "タンキュウヨウロク｜高校の要録 探究の評価と所見",
+  "short_name": "タンキュウヨウロク",
+  "description": "高校の先生のためのアプリです。総合的な探究の時間の「学習活動・観点・評価」と、総合所見を、テーマ・問い・方法・分かったことや、部活動・資格などの材料から組み立てます。生徒のふり返り（Forms）の貼りつけ、字数と欄の行数、です・ますの混じり",
+  "id": "/tankyuu-youroku/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#1d4ed8",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
